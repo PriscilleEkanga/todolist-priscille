@@ -168,12 +168,13 @@ function App() {
         </div>
         <p>{progression}% accompli 🌷</p>
       </header>
-        {/* 🎉 Message de félicitations */}
-    {taches.length > 0 && taches.every(t => t.terminee) && (
-      <div className="felicitations">
-        🎉 Félicitations {reponses.nom} ! Tu as terminé toutes tes tâches 💖
-      </div>
-    )}
+        { /* 🎉 Message de félicitations */ }
+  {taches.length > 0 && taches.every(t => t.terminee) && (
+    <div className="felicitations">
+      🎉 Félicitations {reponses.nom} ! Tu as terminé toutes tes tâches 💖
+    </div>
+  )}
+
 
       {/* Sélecteur de catégorie */}
       <div className="selection-categorie">
