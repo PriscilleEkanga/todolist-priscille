@@ -107,13 +107,6 @@ function App() {
   const total = taches.length;
   const terminees = taches.filter((t) => t.terminee).length;
   const progression = total ? Math.round((terminees / total) * 100) : 0;
- 
-    {/* 🎉 Message de félicitations */}
-  {taches.length > 0 && taches.every(t => t.terminee) && (
-    <div className="felicitations">
-      🎉 Félicitations {reponses.nom} ! Tu as terminé toutes tes tâches 💖
-    </div>
-  )}
 
 
   // 🔹 Pages d’onboarding
@@ -175,6 +168,12 @@ function App() {
         </div>
         <p>{progression}% accompli 🌷</p>
       </header>
+        {/* 🎉 Message de félicitations */}
+    {taches.length > 0 && taches.every(t => t.terminee) && (
+      <div className="felicitations">
+        🎉 Félicitations {reponses.nom} ! Tu as terminé toutes tes tâches 💖
+      </div>
+    )}
 
       {/* Sélecteur de catégorie */}
       <div className="selection-categorie">
